@@ -109,6 +109,8 @@
 ;; prevent comilation buffers paging with less
 (setenv "PAGER" "cat")
 
+(setq printer-name "HL-L2370DW")
+
 ;; set up windows in main perspective
 (progn
   (interactive)

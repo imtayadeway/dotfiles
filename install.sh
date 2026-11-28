@@ -12,6 +12,7 @@ readonly DOTFILES=(
     bundle/config
     config/ipod-sync.conf
     config/redshift.conf
+    cups-bsd
     emacs.d
     gemrc
     gitconfig
